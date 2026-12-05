@@ -30,3 +30,6 @@ streamlit run app/dashboard.py
 
 ## Conclusion
 AI and automation may affect some job roles. Learning digital skills and adapting to new technologies can help people prepare for future changes.
+
+Project development is in progress.
+
